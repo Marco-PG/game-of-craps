@@ -18,9 +18,13 @@ A Java Swing application for the Game of Craps. The interface includes dice and 
 
 I am practicing separating game rules from the view and connecting controls to changes in game state. A key challenge is keeping dice, point, and win-total displays consistent as a round progresses.
 
+## Screenshot
+
+![Game of Craps showing a winning round and player totals](game-of-craps.svg)
+
 ## Repository status
 
-This repository currently contains project documentation. The Java source files and run instructions are pending upload.
+This repository currently contains project documentation and an actual application screenshot. The Java source files and run instructions are pending upload.
 
 ## Portfolio
 
