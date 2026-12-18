@@ -1,0 +1,47 @@
+Assignment name: Assignment 6
+TCSS 305 B: Programming Practicum, Fall 2026
+
+
+Name: Marco Perez-Gonzalez
+UWNetID: marcopg
+
+
+Assignment Overview:
+I built a Java Swing version of craps where a player can enter a starting bank, place a bet, and play multiple rounds
+against the house. The main programming challenge was keeping track of what each roll meant. A 7 wins on the first roll,
+but once the player has a point, a 7 loses. The game also has to remember the player’s bank and score between rounds.
+The interface shows the dice, point, bet, and balance so the player can follow what happened. I used JUnit tests to
+check the game rules and played rounds in the GUI to check what the player actually sees
+
+
+Technical Impression:
+I started with three packages and got one button working before adding the rest of the game. GameOfCraps opens the
+window, Craps keeps track of the round, and CrapsView handles button clicks and displays the results. One mistake I
+made early on was calling setText on die1Label three times. I was getting the right numbers from the model, but each
+call wrote over the previous one. I fixed it by updating the label for each die and the total separately
+
+The point was easier to understand once I could see it on screen. In one round I rolled an 8 and then a 5. The total
+changed to 5 while the point stayed at 8. The same idea helped me work through betting because I had to keep the
+available balance separate from the money already on the table. With a $100 bank, placing a $10 bet brought the balance
+down to $90 before I rolled. When I lost, the bet cleared and the bank stayed at $90. Subtracting the bet again there
+would have charged me twice
+
+I also had to set up a test folder in IntelliJ and mark it as a Test Sources Root. The dice tests use fixed random
+seeds so I can check a particular result each time I run them. All 16 JUnit tests passed. I then checked the interface
+by entering 91, -1, and abc with a $90 bank. Each entry produced an error and left the balance alone. I also checked
+that Play Again kept the score and bank, while Reset Session cleared both and let me enter a new starting amount
+
+
+Unresolved problems in my submission:
+
+None that I am aware of
+
+
+Citations and Collaborations:
+I did use ChatGPT to add naming and style guidelines
+
+Extra Credit Attempted:
+None
+
+Questions:
+none
